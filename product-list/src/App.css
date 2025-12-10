@@ -1,0 +1,128 @@
+/* Global body */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+}
+
+/* App wrapper */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #111827;
+  padding: 16px 24px;
+  color: #ffffff;
+}
+
+.navbar-title {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* Page content */
+.content {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+/* Filters bar */
+.filters-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-input,
+.select-input {
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+/* Product grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* Product card */
+.product-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.product-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.product-name {
+  margin: 6px 0 2px;
+  font-size: 16px;
+}
+
+.product-category {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.product-price {
+  margin: 6px 0;
+  font-weight: bold;
+  color: #1f2933;
+}
+
+.product-rating {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: #f59e0b;
+}
+
+/* Add to cart button */
+.add-to-cart-btn {
+  padding: 8px 12px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* No products message */
+.no-products {
+  text-align: center;
+  margin-top: 40px;
+  color: #4b5563;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .filters-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
